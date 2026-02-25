@@ -3,15 +3,18 @@
 
 <head>
     <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hangman</title>
+
     <link rel="stylesheet" href="./style.css">
-    <title>Document</title>
 </head>
 
 <body>
-    <h1>Hang Man</h1>
-    <section class="lettersPart">
-        <div class="leters">
+    <h1 class="title">Hangman</h1>
+
+    <main class="container">
+        <section class="letters">
             <div id="A">A</div>
             <div id="B">B</div>
             <div id="C">C</div>
@@ -38,19 +41,20 @@
             <div id="X">X</div>
             <div id="Y">Y</div>
             <div id="Z">Z</div>
-        </div>
+        </section>
 
-        <div class="imagesAndShowWord">
+        <section class="display">
             <img src="./images/hangman0.png" alt="hangman">
-            <div class="lines"></div>
-        </div>
-    </section>
 
+            <div class="clue"></div>
+        </section>
 
-    <div class="resetPart">
-        <p>Choose your word and see it's correct or not</p>
-        <button class="resetBtn">reset</button>
-    </div>
+    </main>
+
+    <footer class="status">
+        <p>Choose any letter you think is correct</p>
+        <button class="reset-btn">reset</button>
+    </footer>
 
     <script src="./script.js"></script>
 </body>

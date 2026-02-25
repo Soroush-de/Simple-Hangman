@@ -1,103 +1,169 @@
 * {
-  margin: 0;
-  padding: 0;
-  text-decoration: none;
-  outline: none;
-  box-sizing: border-box;
-  background-color: #eeedfb;
+    padding: 0;
+    margin: 0;
+    font-family: cursive;
+    box-sizing: border-box;
+    background-color: #efebe9;
 }
+
 body {
-  width: 100%;
-  height: 100vh;
-  padding: 20px 0;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  align-items: center;
-  gap: 24px;
-}
-.leters {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-evenly;
-  gap: 25px;
-  padding: 0 10px;
-}
-.lettersPart {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  align-items: center;
-  gap: 20px;
-}
-.leters div {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  cursor: pointer;
-  font-size: 22px;
-  width: 50px;
-  height: 50px;
-  border: solid 1px #000;
-  border-radius: 10px;
-  transition: all 0.2s;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    padding: 24px 0;
 }
 
-.leters div:hover {
-  background-color: whitesmoke;
-  transform: translateY(-3px) scale(1.1, 1.1);
-}
-.leters div:active {
-  background-color: whitesmoke;
-  transform: scale(1.1);
+
+.letters {
+    width: clamp(300px, 100%, 1200px);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    gap: 16px;
+    padding: 0 10px;
 }
 
-.imagesAndShowWord {
-  width: 100%;
-  display: flex;
-  justify-content: space-around;
-  align-items: center;
-  gap: 100px;
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 32px;
 }
 
-.imagesAndShowWord img {
-  width: 150px;
+.letters div {
+    cursor: pointer;
+    font-size: 20px;
+    width: 50px;
+    height: 50px;
+    border: solid 1px #000;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.3s;
 }
 
-.lines {
-  font-size: 3rem;
-  letter-spacing: 20px;
+.letters div:hover {
+    background-color: #bdb9b7;
+    transform: translateY(-3px) scale(1.1, 1.1);
 }
 
-.resetPart {
-  max-width: 100%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 14px;
+.display {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 100px;
 }
 
-.resetBtn {
-  width: 50%;
-  height: 40px;
-  border-radius: 5px;
-  border: #000 2px solid;
-  font-size: 1.3rem;
-  transition: all 0.2s linear;
+.display img {
+    width: 150px;
 }
 
-.resetBtn:hover {
-  background-color: lightgray;
+.clue {
+    font-size: 3rem;
+    letter-spacing: 20px;
 }
 
-.resetPart p {
-  font: bold 1.2rem cursive;
+footer{
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+}
+
+.reset-btn{
+    width: 50%;
+    height: 40px;
+    font-size: 1.3rem;
+    border: #000 2px solid;
+    transition: all 0.2s linear;
+    border-radius: 5px;
+}
+
+.reset-btn:hover{
+    background-color: #bdb9b7;
+}
+
+footer p{
+    font: bold 1.2rem cursive;
 }
 
 .clicked {
-  background-color: #bdb9b7;
+    background-color: #bdb9b7;
 }
 
 .clicked:hover {
-  transform: unset !important;
+    transform: unset !important;
+}
+
+
+@media(min-width: 481px) and (max-width: 1200px) {
+    body {
+        padding: 16px 0;
+    }
+
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    .letters div {
+        width: 45px;
+        height: 45px;
+    }
+
+    .display img {
+        width: 110px;
+    }
+
+    .clue {
+        font-size: 2.5rem;
+    }
+}
+
+@media(min-width: 280px) and (max-width: 480px) {
+    body {
+        padding: 10px 0;
+    }
+
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    .letters div {
+        width: 40px;
+        height: 40px;
+    }
+
+    .display {
+        flex-direction: column-reverse;
+        gap: 50px;
+    }
+
+    .display img {
+        width: 110px;
+    }
+
+    .clue {
+        width: 100%;
+        padding: 0 12px;
+        font-size: 1.6rem;
+        text-align: center;
+        word-wrap: break-word;
+        word-break: break-all;
+    }
+
+    footer p{
+        text-align: center;
+    }
+
+    .reset-btn{
+        font-size: 1.1rem;
+    }
 }
